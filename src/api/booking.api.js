@@ -10,3 +10,12 @@ export async function createBooking(bookingData) {
         body: JSON.stringify(bookingData)
     });
 }
+
+export async function getBookingById(bookingId) {
+    return await fetch(`${BASE_URL}/booking/${bookingId}`, {
+        method: 'GET',
+        headers: {
+            'Accept': 'application/json'
+        }
+    });
+}
