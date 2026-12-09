@@ -1,8 +1,7 @@
 {
   "name": "restful-booker-api-tests",
   "version": "1.0.0",
-  "description": "Automated API tests for Restful-booker using JavaScript, Fetch API, Mocha and Chai.",
-  "main": "index.js",
+  "description": "Automated API tests for Restful-booker using JavaScript, Fetch API, Mocha, Chai and Faker.js.",
   "scripts": {
     "test": "mocha \"src/tests/**/*.test.js\" --timeout 10000"
   },

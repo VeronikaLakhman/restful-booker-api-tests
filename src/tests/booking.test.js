@@ -36,7 +36,7 @@ describe('Booking API', () => {
             expect(response.status).to.equal(201);
 
             bookingId = undefined;
-        } 
+        }
     });
 
     it('should create a booking with valid data', async () => {
