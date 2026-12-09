@@ -31,3 +31,12 @@ export async function updateBooking(bookingId, bookingData, token) {
         body: JSON.stringify(bookingData)
     });
 }
+
+export async function deleteBooking(bookingId, token) {
+    return await fetch(`${BASE_URL}/booking/${bookingId}`, {
+        method: 'DELETE',
+        headers: {
+            'Cookie': `token=${token}`
+        }
+    });
+}
