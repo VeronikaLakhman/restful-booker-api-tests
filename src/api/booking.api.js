@@ -19,3 +19,15 @@ export async function getBookingById(bookingId) {
         }
     });
 }
+
+export async function updateBooking(bookingId, bookingData, token) {
+    return await fetch(`${BASE_URL}/booking/${bookingId}`, {
+        method: 'PUT',
+        headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+            'Cookie': `token=${token}`
+        },
+        body: JSON.stringify(bookingData)
+    });
+}
