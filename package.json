@@ -1,0 +1,22 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Automated API tests for Restful-booker using JavaScript, Fetch API, Mocha, Chai and Faker.js.",
+  "scripts": {
+    "test": "mocha \"src/tests/**/*.test.js\" --timeout 10000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VeronikaLakhman/restful-booker-api-tests.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/VeronikaLakhman/restful-booker-api-tests/issues"
+  },
+  "homepage": "https://github.com/VeronikaLakhman/restful-booker-api-tests#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
+  }
+}
